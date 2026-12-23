@@ -1,0 +1,52 @@
+{
+  "name": "clearpix-mcp-server",
+  "mcpName": "io.github.qilong164765913/clearpix-mcp-server",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for ClearPix AI — 4K image & video upscaling (Seedance 2.6 / Kling / Veo draft to 4K, save up to 89%), natural depixelate, semantic watermark removal, and hair-level background removal with local file read/write support.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "clearpix-mcp-server": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "start": "node ./index.mjs",
+    "test": "node ./test_mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "clearpix",
+    "clearpix-ai",
+    "4k-video-upscaler",
+    "image-upscaler",
+    "depixelate",
+    "watermark-remover",
+    "background-remover",
+    "seedance-2-6",
+    "kling-upscaler",
+    "claude-code",
+    "cursor",
+    "antigravity"
+  ],
+  "homepage": "https://clearpixai.com/api-docs/#mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qilong164765913/clearpix-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qilong164765913/clearpix-mcp-server/issues",
+    "email": "support@clearpixai.com"
+  },
+  "author": "ClearPix AI <support@clearpixai.com> (https://clearpixai.com)",
+  "license": "MIT"
+}

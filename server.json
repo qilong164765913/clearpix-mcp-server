@@ -1,0 +1,48 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.qilong164765913/clearpix-mcp-server",
+  "description": "Official MCP server for ClearPix AI: 4K image & video upscaling (save up to 89% on Seedance 2.6 / Kling 4K), natural depixelate, watermark removal & hair-level cutout. 20 free starter API credits, zero subscription.",
+  "repository": {
+    "url": "https://github.com/qilong164765913/clearpix-mcp-server",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://clearpixai.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer cpx_live_... (claim 20 free starter API credits at https://clearpixai.com/api-docs/#mcp)",
+          "is_required": false,
+          "is_secret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "clearpix-mcp-server",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environment_variables": [
+        {
+          "name": "CLEARPIX_API_KEY",
+          "description": "ClearPix Commercial Developer API key (prefix cpx_live_..., get 20 free starter credits at https://clearpixai.com/api-docs/#mcp)",
+          "is_required": false,
+          "is_secret": true
+        },
+        {
+          "name": "CLEARPIX_API_BASE_URL",
+          "description": "Optional API base URL override (defaults to https://clearpixai.com/api/v1)",
+          "is_required": false,
+          "is_secret": false
+        }
+      ]
+    }
+  ]
+}
