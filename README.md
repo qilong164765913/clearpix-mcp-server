@@ -1,3 +1,5 @@
+[![ClearPix AI MCP Connector on Glama](https://glama.ai/mcp/connectors/com.clearpixai/clearpix/badges/score.svg)](https://glama.ai/mcp/connectors/com.clearpixai/clearpix)
+
 # ClearPix AI MCP Server (`clearpix-mcp-server`)
 
 **Official Model Context Protocol (MCP) server for [ClearPix AI](https://clearpixai.com/)** — lets **Claude Code, Cursor, Antigravity, Windsurf, VS Code Copilot, Codex, OpenClaw, and Claude Desktop** upscale blurry photos & AI videos (Seedance 2.6 / Kling 4.5 / Veo / Runway → True 4K, saving up to **89%** vs native 4K), naturally depixelate images & videos, remove watermarks/logos/text, and cut out hair-level transparent PNGs with **zero subscription** and **20 free starter API credits**.
